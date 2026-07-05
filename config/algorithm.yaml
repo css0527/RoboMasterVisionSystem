@@ -1,0 +1,22 @@
+detector:
+  light_min_ratio: 0.1
+  light_max_ratio: 10.0
+  light_min_angle: 0.0
+  light_max_angle: 45.0
+  armor_aspect_ratio_min: 1.0
+  armor_aspect_ratio_max: 3.0
+  armor_std_dev_threshold: 20.0
+
+tracker:
+  roi_stretch: 2.0
+
+prediction:
+  process_noise_std: 0.1
+  measurement_noise_std: 0.5
+
+armor:
+  small_armor_half_width_mm: 65.0
+  small_armor_half_height_mm: 27.5
+  big_armor_half_width_mm: 110.0
+  big_armor_half_height_mm: 27.5
+  

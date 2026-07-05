@@ -1,0 +1,16 @@
+serial_port: "/dev/ttyUSB0"
+serial_baudrate: 460800
+
+offset: # Camera offset from gimbal center (mm)
+  x_mm: 50.0
+  y_mm: 0.0
+  z_mm: 20.0
+
+armor:
+  small:
+    half_width_mm: 65.0
+    half_height_mm: 27.5
+  big:
+    half_width_mm: 110.0
+    half_height_mm: 27.5
+     
